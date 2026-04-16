@@ -1,0 +1,14 @@
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\WindowsFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\WindowsFormsApp.AssemblyInfoInputs.cache
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\WindowsFormsApp.AssemblyInfo.cs
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\sadas\programmingProject\task2\bin\Debug\net8.0-windows\windowsformsapp.exe
+C:\Users\sadas\programmingProject\task2\bin\Debug\net8.0-windows\windowsformsapp.deps.json
+C:\Users\sadas\programmingProject\task2\bin\Debug\net8.0-windows\windowsformsapp.runtimeconfig.json
+C:\Users\sadas\programmingProject\task2\bin\Debug\net8.0-windows\windowsformsapp.dll
+C:\Users\sadas\programmingProject\task2\bin\Debug\net8.0-windows\windowsformsapp.pdb
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\windowsformsapp.dll
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\refint\windowsformsapp.dll
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\windowsformsapp.pdb
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\windowsformsapp.genruntimeconfig.cache
+C:\Users\sadas\programmingProject\task2\obj\Debug\net8.0-windows\ref\windowsformsapp.dll

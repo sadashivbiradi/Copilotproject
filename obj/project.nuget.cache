@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Vxn2ajR2rtU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadas\\programmingProject\\task2\\WindowsFormsApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadas\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\sadas\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\sadas\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\sadas\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.26\\microsoft.netcore.app.host.win-x64.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
